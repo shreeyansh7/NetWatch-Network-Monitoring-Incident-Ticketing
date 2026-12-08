@@ -1,0 +1,5 @@
+[
+  {"name": "Example HTTP site", "type": "http", "url": "https://example.com"},
+  {"name": "Google DNS (TCP 53)", "type": "tcp", "host": "8.8.8.8", "port": 53},
+  {"name": "Cloudflare DNS (TCP 53)", "type": "tcp", "host": "1.0.0.1", "port": 53}
+]

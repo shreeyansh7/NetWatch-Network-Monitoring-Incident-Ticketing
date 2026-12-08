@@ -1,0 +1,9 @@
+services:
+  netwatch:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["netwatch-data:/data", "./targets.json:/srv/targets.json:ro"]
+    environment:
+      NETWATCH_INTERVAL: "10"
+volumes:
+  netwatch-data:
